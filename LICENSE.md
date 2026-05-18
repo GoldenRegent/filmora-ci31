@@ -1,4 +1,4 @@
-# 
+# Mejor Adobe Premiere Pro para PC addons es el mejor Adobe Premiere Pro para PC addons con rotoscopia y sampleur. Seguro, confiable y optimizado para el máximo rendimiento.
 
 
 
